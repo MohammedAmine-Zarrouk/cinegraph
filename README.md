@@ -137,3 +137,10 @@ Docker/Streamlit n'a pas été vérifiée dans l'environnement de création.
 
 Pour arrêter : Ctrl+C dans Streamlit, puis docker compose down (sans -v).
 Ne pas supprimer le volume Docker si tu souhaites conserver les données.
+## Aperçu
+
+### Catalogue & recherche
+![Interface Catalogue CinéGraph](assets/catalogue.png)
+
+### Graphe du film (Neo4j)
+![Visualisation du graphe CinéGraph](assets/graphe.png)
