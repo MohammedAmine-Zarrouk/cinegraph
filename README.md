@@ -92,36 +92,8 @@ en même temps que le nœud.
 | compose.yaml | Démarrage du conteneur Neo4j et volume persistant |
 | tests/ | Tests unitaires sans connexion serveur |
 
-## 5. Démonstration CRUD devant le jury (3 minutes)
 
-1. Administration → Nœuds → Films → Ajouter : "Film de démonstration",
-   année 2025. Valider.
-2. Revenir au Catalogue et rechercher ce titre. Son graphe contient
-   le film seul jusqu'à création de liens.
-3. Administration → Relations → A_GENRE → Ajouter / modifier :
-   sélectionner le film et le genre Science-fiction.
-4. Dans Catalogue, ouvrir le film : la nouvelle relation apparaît.
-5. Administration → Nœuds → Films → Modifier : changer le titre du film.
-6. Noter le film (9/10) avec un profil de démonstration. Revenir
-   aux recommandations. La note et l'historique sont stockés dans Neo4j.
-7. Administration → Nœuds → Films → Supprimer : sélectionner uniquement
-   le film de démonstration ; confirmer. Le film et ses liens disparaissent.
-
-Les opérations peuvent également être vérifiées indépendamment dans Neo4j Browser :
-
-```cypher
-MATCH (f:Film)
-RETURN f.id, f.titre, f.annee
-ORDER BY f.titre;
-```
-
-```cypher
-MATCH (a)-[r]->(b)
-RETURN a,r,b
-LIMIT 150;
-```
-
-## 6. Tests et limites
+## 5. Tests et limites
 
 Depuis le dossier CineGraph :
 
